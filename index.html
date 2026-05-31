@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Script School: Master screenwriting & filmmaking with industry mentors. Hands-on courses, screenplay consultations, and career coaching for storytellers.">
+    <meta name="keywords" content="screenwriting course, filmmaking school, online screenplay mentorship, filmmaking workshops, screenplay consultation, film directing classes, filmmaking coaching, creative storytelling courses, online film academy, screenplay writing training">
+    <meta name="author" content="Script School">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Social -->
+    <meta property="og:title" content="Script School | Master Screenwriting & Filmmaking">
+    <meta property="og:description" content="Hands-on screenwriting courses, mentorship, and script consultations. Turn your ideas into professional productions.">
+    <meta property="og:image" content="https://scriptschool.org/og-image.jpg">
+    <meta property="og:url" content="https://scriptschool.org">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Script School | Bring Your Story to Life">
+    <meta name="twitter:description" content="Industry-led filmmaking & screenwriting education. Join the next generation of storytellers.">
+    
+    <!-- Schema Markup (Organization) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "Script School",
+      "url": "https://scriptschool.org",
+      "logo": "https://scriptschool.org/logo.png",
+      "description": "Premium online screenwriting and filmmaking education platform offering mentorship, workshops, and script consultations.",
+      "sameAs": [
+        "https://www.facebook.com/scriptschoolUS",
+        "https://www.instagram.com/script_school",
+        "https://x.com/script_school"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Austin",
+        "addressRegion": "TX",
+        "addressCountry": "US"
+      }
+    }
+    </script>
+    
+    <title>Script School | Master Screenwriting & Filmmaking — Bring Your Story to Life</title>
+    
+    <!-- Google Fonts: Cinematic Elegance -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome 6 (free icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg-dark: #0a0a0c;
+            --charcoal: #121214;
+            --gold: #c9a03d;
+            --gold-light: #e4bc6e;
+            --deep-red: #8b2c2d;
+            --white: #ffffff;
+            --off-white: #f4f4f6;
+            --glass-bg: rgba(20, 20, 26, 0.7);
+            --glass-border: rgba(201, 160, 61, 0.25);
+            --shadow-gold: 0 10px 30px -10px rgba(201, 160, 61, 0.3);
+            --transition: all 0.4s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--off-white);
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3, h4, .logo, .cinematic-font {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 32px;
+        }
+
+        /* Sticky Header */
+        .header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(10, 10, 12, 0.85);
+            backdrop-filter: blur(14px);
+            border-bottom: 1px solid rgba(201, 160, 61, 0.2);
+            transition: var(--transition);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 32px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--gold-light), var(--gold));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--off-white);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        .btn-consult-nav {
+            background: var(--gold);
+            color: var(--bg-dark) !important;
+            padding: 8px 20px;
+            border-radius: 40px;
+            font-weight: 700;
+            transition: var(--transition);
+        }
+
+        .btn-consult-nav:hover {
+            background: var(--gold-light);
+            transform: scale(1.02);
+            box-shadow: var(--shadow-gold);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            position: relative;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, #000000, #1a1a1e), url('https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=2071&auto=format') center/cover no-repeat;
+            background-blend-mode: overlay;
+            background-attachment: fixed;
+        }
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 20% 30%, rgba(0,0,0,0.5), rgba(0,0,0,0.85));
+        }
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            padding: 80px 32px;
+        }
+        .hero h1 {
+            font-size: 4.2rem;
+            line-height: 1.2;
+            background: linear-gradient(to right, #fff, var(--gold-light));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 24px;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            line-height: 1.5;
+            margin-bottom: 32px;
+            color: #ddd;
+        }
+        .btn-group {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .btn-primary, .btn-secondary {
+            padding: 14px 36px;
+            border-radius: 40px;
+            font-weight: 700;
+            transition: var(--transition);
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn-primary {
+            background: var(--gold);
+            color: #0a0a0c;
+            border: none;
+        }
+        .btn-primary:hover {
+            background: var(--gold-light);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px -5px rgba(201,160,61,0.4);
+        }
+        .btn-secondary {
+            border: 1.5px solid var(--gold);
+            color: var(--gold);
+            background: transparent;
+        }
+        .btn-secondary:hover {
+            background: rgba(201,160,61,0.1);
+            transform: translateY(-3px);
+        }
+        .stats-grid {
+            display: flex;
+            gap: 48px;
+            margin-top: 60px;
+            flex-wrap: wrap;
+        }
+        .stat-item h3 {
+            font-size: 2.2rem;
+            color: var(--gold);
+        }
+        
+        /* Glass Cards */
+        .section-title {
+            text-align: center;
+            font-size: 3rem;
+            margin-bottom: 48px;
+            position: relative;
+            display: inline-block;
+            width: 100%;
+        }
+        .section-title:after {
+            content: '';
+            width: 80px;
+            height: 3px;
+            background: var(--gold);
+            display: block;
+            margin: 16px auto 0;
+        }
+        .courses-grid, .features-grid, .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 32px;
+            margin: 40px 0;
+        }
+        .glass-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            padding: 28px;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+        .glass-card:hover {
+            transform: translateY(-8px);
+            border-color: var(--gold);
+            box-shadow: 0 20px 35px -12px rgba(0,0,0,0.5), 0 0 0 1px rgba(201,160,61,0.3);
+        }
+        .card-icon {
+            font-size: 2.5rem;
+            color: var(--gold);
+            margin-bottom: 20px;
+        }
+        .glass-card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 12px;
+        }
+        .card-btn {
+            margin-top: 20px;
+            display: inline-block;
+            color: var(--gold);
+            font-weight: 600;
+            text-decoration: none;
+        }
+        /* Process steps */
+        .process-steps {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 16px;
+            margin-top: 50px;
+        }
+        .step {
+            flex: 1;
+            background: rgba(0,0,0,0.4);
+            border-radius: 32px;
+            padding: 28px;
+            text-align: center;
+            border-left: 2px solid var(--gold);
+        }
+        /* FAQ accordion */
+        .faq-item {
+            background: rgba(20,20,26,0.6);
+            border-radius: 20px;
+            margin-bottom: 16px;
+            overflow: hidden;
+        }
+        .faq-question {
+            padding: 20px 28px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            background: rgba(0,0,0,0.3);
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: 0.35s ease;
+            padding: 0 28px;
+            color: #ccc;
+        }
+        .faq-item.active .faq-answer {
+            max-height: 200px;
+            padding: 0 28px 20px 28px;
+        }
+        /* Contact */
+        .contact-split {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            background: linear-gradient(145deg, #0e0e12, #050507);
+            border-radius: 32px;
+            padding: 40px;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 14px;
+            background: #1e1e24;
+            border: 1px solid #333;
+            border-radius: 16px;
+            color: white;
+            margin-bottom: 16px;
+        }
+        .map-placeholder {
+            border-radius: 24px;
+            overflow: hidden;
+            height: 300px;
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border-radius: 24px;
+        }
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 28px;
+            margin-top: 24px;
+        }
+        .social-icon-link {
+            color: var(--off-white);
+            transition: var(--transition);
+            display: inline-block;
+        }
+        .social-icon-link i {
+            font-size: 1.8rem;
+        }
+        .social-icon-link:hover {
+            color: var(--gold);
+            transform: translateY(-4px);
+        }
+        footer {
+            background: #030305;
+            padding: 60px 32px 32px;
+            margin-top: 80px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+            gap: 40px;
+        }
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hero h1 { font-size: 2.5rem; }
+            .contact-split { grid-template-columns: 1fr; }
+            .stats-grid { gap: 24px; }
+            .container { padding: 0 20px; }
+        }
+        .mobile-menu-btn {
+            display: none;
+            font-size: 1.8rem;
+            color: var(--gold);
+            cursor: pointer;
+        }
+        @media (max-width: 980px) {
+            .nav-links { display: none; }
+            .mobile-menu-btn { display: block; }
+        }
+        .mobile-nav-active {
+            display: flex !important;
+            flex-direction: column;
+            position: absolute;
+            top: 75px;
+            left: 0;
+            width: 100%;
+            background: #0a0a0cee;
+            backdrop-filter: blur(20px);
+            padding: 24px;
+            gap: 20px;
+            z-index: 999;
+        }
+        .btn-wa {
+            background: var(--deep-red);
+        }
+        .glow-text {
+            text-shadow: 0 0 12px rgba(201,160,61,0.4);
+        }
+        .lazy-bg {
+            background-size: cover;
+        }
+        [data-aos] { opacity: 0; transform: translateY(20px); transition: 0.7s ease; }
+        [data-aos].aos-animate { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body>
+
+<header class="header">
+    <div class="nav-container">
+        <div class="logo" ><a href="https://scriptschool.org/" style="color:#FFFFFF">SCRIPT SCHOOL</a></div>
+        <div class="mobile-menu-btn" id="mobileMenuBtn"><i class="fas fa-film"></i></div>
+        <div class="nav-links" id="navLinks">
+            <a href="#https://scriptschool.org/">Home</a>
+            <a href="#courses">Courses</a>
+            <a href="#mentorship">Mentorship</a>
+            <a href="#whyus">Why Us</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#faq">FAQ</a>
+            <a href="https://scriptschool.org/contact-us/">Contact</a>
+            <a href="https://scriptschool.org/contact-us/" class="btn-consult-nav">Book Consultation</a>
+        </div>
+    </div>
+</header>
+
+<main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content" data-aos>
+            <h1>Master Screenwriting & Filmmaking With Industry Professionals</h1>
+            <p>Hands-on screenwriting courses, filmmaking mentorship, script consultations, and creative coaching designed to help writers and filmmakers turn ideas into professional productions.</p>
+            <div class="btn-group">
+                <a href="#courses" class="btn-primary">Explore Courses</a>
+                <a href="#consultation" class="btn-secondary">Book a Consultation</a>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-item"><h3 class="counter" data-target="2800">0</h3><p>Students Worldwide</p></div>
+                <div class="stat-item"><h3 class="counter" data-target="1240">0</h3><p>Scripts Completed</p></div>
+                <div class="stat-item"><h3 class="counter" data-target="32">0</h3><p>Mentors</p></div>
+                <div class="stat-item"><h3 class="counter" data-target="58">0</h3><p>Industry Workshops</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Script School -->
+    <section style="padding: 80px 0;">
+        <div class="container" data-aos>
+            <h2 class="section-title">Where Stories Become Cinema</h2>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center;">
+                <div>
+                    <p style="font-size: 1.2rem; line-height: 1.6;">Founded by award-winning screenwriters and film producers, Script School is a sanctuary for storytellers. We don't just teach theory — we provide real mentorship, script development labs, and hands-on filmmaking guidance. From first draft to festival submission, our mission is to empower creators with confidence, craft, and industry connections. Every student is a future filmmaker.</p>
+                    <p style="margin-top: 20px;"><i class="fas fa-quote-left" style="color: var(--gold); margin-right: 8px;"></i> Storytelling is the most powerful tool we have. Let's bring yours to life.</p>
+                </div>
+                <div><img src="https://images.unsplash.com/photo-1500462918059-b1a0cb512f1d?w=600&auto=format" alt="Filmmaking set" style="width:100%; border-radius: 28px; box-shadow: 0 20px 30px -10px black;"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" style="padding: 60px 0; background: #0c0c10;">
+        <div class="container">
+            <h2 class="section-title">Master Your Craft</h2>
+            <div class="courses-grid" id="coursesGrid"></div>
+        </div>
+    </section>
+
+    <!-- Mentorship Section Anchor -->
+    <div id="mentorship" style="scroll-margin-top: 100px;"></div>
+
+    <!-- Why Choose Us -->
+    <section id="whyus" style="padding: 80px 0;">
+        <div class="container">
+            <h2 class="section-title">Why Choose Us</h2>
+            <div class="features-grid">
+                <div class="glass-card"><i class="fas fa-chalkboard-user card-icon"></i><h3>Industry Mentors</h3><p>Learn from working screenwriters and directors.</p></div>
+                <div class="glass-card"><i class="fas fa-clapperboard card-icon"></i><h3>Real-World Learning</h3><p>Practical assignments, live feedback, production insights.</p></div>
+                <div class="glass-card"><i class="fas fa-comment-dots card-icon"></i><h3>Personalized Feedback</h3><p>Script notes and coaching tailored to your vision.</p></div>
+                <div class="glass-card"><i class="fas fa-globe card-icon"></i><h3>Networking</h3><p>Connect with peers and executives.</p></div>
+                <div class="glass-card"><i class="fas fa-film card-icon"></i><h3>Practical Filmmaking</h3><p>From pitch to post-production.</p></div>
+                <div class="glass-card"><i class="fas fa-users card-icon"></i><h3>Collaborative Community</h3><p>Write, shoot, and grow together.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" style="padding: 60px 0; background: radial-gradient(circle at 10% 20%, #0f0f13, #020203);">
+        <div class="container">
+            <h2 class="section-title">Voices from the Industry</h2>
+            <div class="testimonials-grid" id="testimonialsGrid"></div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section style="padding: 80px 0;">
+        <div class="container">
+            <h2 class="section-title">How Script School Works</h2>
+            <div class="process-steps">
+                <div class="step"><i class="fas fa-calendar-alt" style="font-size:2rem; color:var(--gold)"></i><h3>Step 1</h3><p>Book Consultation</p></div>
+                <div class="step"><i class="fas fa-book-open"></i><h3>Step 2</h3><p>Choose Your Course</p></div>
+                <div class="step"><i class="fas fa-person-chalkboard"></i><h3>Step 3</h3><p>Work With Mentors</p></div>
+                <div class="step"><i class="fas fa-pen-fancy"></i><h3>Step 4</h3><p>Build Screenplay/Film</p></div>
+                <div class="step"><i class="fas fa-rocket"></i><h3>Step 5</h3><p>Launch Creative Career</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section id="faq" style="padding: 60px 0;">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div id="faqContainer"></div>
+        </div>
+    </section>
+
+    <!-- Contact & Map with Social Icons (links added) -->
+    <section id="contact" style="padding: 60px 0;">
+        <div class="container">
+            <h2 class="section-title">Start Your Creative Journey Today</h2>
+            <div class="contact-split">
+                <div>
+                    <form id="contactForm">
+                        <input type="text" placeholder="Full Name" required>
+                        <input type="email" placeholder="Email Address" required>
+                        <input type="tel" placeholder="Phone">
+                        <select>
+                            <option>Screenwriting 101</option><option>TV Pilot Lab</option><option>Horror Screenplay</option><option>Mentorship Program</option>
+                        </select>
+                        <textarea rows="3" placeholder="Your creative question..."></textarea>
+                        <button type="submit" class="btn-primary" style="width:100%">Send Message <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+                <div>
+                    <div class="map-placeholder">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d13773.321545718049!2d-97.754955!3d30.341559000000004!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2bf2835640855%3A0xaa6dfd5f7f6ebc04!2sScript%20School!5e0!3m2!1sen!2sbd!4v1780220467395!5m2!1sen!2sbd" width="600" height="450" style="border:0; width:100%;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <!-- Social Icons with real links -->
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/scriptschoolUS" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/script_school" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://x.com/script_school" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="X (Twitter)">
+                            <i class="fab fa-x-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container footer-grid">
+        <div><h3>Script School</h3><p style="margin-top:10px;">Premium online film academy — mentorship, courses, and consultations to elevate storytellers worldwide.</p></div>
+        <div><h4>Quick Links</h4><a href="#courses" style="color:#ccc; display:block;">Courses</a><a href="#mentorship" style="color:#ccc;">Mentorship</a><a href="#faq">FAQ</a></div>
+        <div><h4>Newsletter</h4><input type="email" placeholder="your@email.com" style="background:#222"><button class="btn-primary" style="margin-top:8px">Subscribe</button></div>
+    </div>
+    <div style="text-align:center; margin-top:40px; border-top:1px solid #222; padding-top:30px;">© 2026 Script School — Bring Your Story to Life</div>
+</footer>
+
+<script>
+    // Dynamic courses from brief
+    const courses = [
+        { name: "Screenwriting 101", icon: "fa-film", desc: "Fundamentals of visual storytelling & structure.", link: "https://scriptschool.org/courses/" },
+        { name: "TV Pilot Lab", icon: "fa-tv", desc: "Develop your series concept and pilot script.", link: "https://scriptschool.org/courses/" },
+        { name: "Horror Screenplay Writing", icon: "fa-skull", desc: "Craft tension and terror for the screen.", link: "https://scriptschool.org/courses/horror-movie-screenplay-writing/" },
+        { name: "Pitching & Packaging", icon: "fa-chart-line", desc: "Master the art of selling your project.", link: "https://scriptschool.org/courses/" },
+        { name: "Raise Money for First Movie", icon: "fa-dollar-sign", desc: "Crowdfunding & investor strategies.", link: "https://scriptschool.org/courses/" },
+        { name: "Casting Director Workshop", icon: "fa-users", desc: "Audition techniques & casting insights.", link: "https://scriptschool.org/courses/" },
+        { name: "Private Script Consultation", icon: "fa-file-alt", desc: "One-on-one feedback from pros.", link: "https://scriptschool.org/private-consultations/" },
+        { name: "Filmmaking Mentorship", icon: "fa-chalkboard", desc: "Long-term career & project guidance.", link: "https://scriptschool.org/about-us/" },
+        { name: "Youth Filmmaking Programs", icon: "fa-child", desc: "Creative camps for young storytellers.", link: "https://scriptschool.org/" },
+        { name: "Feature Film Writing", icon: "fa-video", desc: "From outline to final draft.", link: "https://scriptschool.org/courses/" }
+    ];
+    const coursesGrid = document.getElementById("coursesGrid");
+    courses.forEach(c => {
+        const card = document.createElement("div");
+        card.className = "glass-card";
+        card.innerHTML = `<i class="fas ${c.icon} card-icon"></i><h3>${c.name}</h3><p>${c.desc}</p><a href="${c.link}" class="card-btn" target="_blank">Enroll Now <i class="fas fa-arrow-right"></i></a>`;
+        coursesGrid.appendChild(card);
+    });
+
+    const testimonials = [
+        { name: "Adrian Vega", role: "Screenwriter, Netflix", text: "Script School gave me the structure and feedback to finally finish my feature. Mentors are gold.", rating: 5 },
+        { name: "Maya Chen", role: "Indie Filmmaker", text: "The mentorship program is unlike any other. Real notes, real connections. My film got into SXSW.", rating: 5 },
+        { name: "David O.", role: "TV Writer", text: "Pitching workshop landed me a manager. Highly recommend for serious storytellers.", rating: 5 }
+    ];
+    const testGrid = document.getElementById("testimonialsGrid");
+    testimonials.forEach(t => {
+        const el = document.createElement("div");
+        el.className = "glass-card";
+        el.innerHTML = `<i class="fas fa-star" style="color:var(--gold)"></i><i class="fas fa-star" style="color:var(--gold)"></i><i class="fas fa-star" style="color:var(--gold)"></i><i class="fas fa-star" style="color:var(--gold)"></i><i class="fas fa-star" style="color:var(--gold)"></i><p style="margin:15px 0">“${t.text}”</p><h4>${t.name}</h4><small>${t.role}</small>`;
+        testGrid.appendChild(el);
+    });
+
+    const faqs = [
+        { q: "What is Script School?", a: "An online film academy offering courses and mentorship in screenwriting, directing, and production." },
+        { q: "Are courses beginner friendly?", a: "Absolutely! From foundations to advanced workshops, we welcome all levels." },
+        { q: "Do you offer mentorship?", a: "Yes, one-on-one mentorship with industry professionals is our core." },
+        { q: "How do consultations work?", a: "Book a 45-min session via Zoom with a script consultant." },
+        { q: "Are classes online?", a: "All courses are remote, live sessions + on-demand materials." },
+        { q: "Can filmmakers join?", a: "Directors, producers, writers — all storytellers are welcome." },
+        { q: "Do you help with screenplay development?", a: "We offer script notes, development labs, and rewrites guidance." },
+        { q: "What tools do students need?", a: "Just a computer, writing software, and passion." }
+    ];
+    const faqContainer = document.getElementById("faqContainer");
+    faqs.forEach((faq, idx) => {
+        const div = document.createElement("div");
+        div.className = "faq-item";
+        div.innerHTML = `<div class="faq-question">${faq.q} <i class="fas fa-plus"></i></div><div class="faq-answer">${faq.a}</div>`;
+        div.querySelector(".faq-question").addEventListener("click", () => {
+            div.classList.toggle("active");
+        });
+        faqContainer.appendChild(div);
+    });
+
+    // Counters animation
+    const counters = document.querySelectorAll(".counter");
+    const animateCounters = () => {
+        counters.forEach(c => {
+            const target = +c.getAttribute("data-target");
+            let count = 0;
+            const update = () => {
+                if(count < target) { count += Math.ceil(target/80); c.innerText = count; requestAnimationFrame(update); }
+                else c.innerText = target;
+            };
+            update();
+        });
+    };
+    setTimeout(animateCounters, 500);
+    
+    // Smooth scroll for navigation
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e){
+            e.preventDefault();
+            const targetId = this.getAttribute('href');
+            if(targetId === "#") return;
+            const target = document.querySelector(targetId);
+            if(target) target.scrollIntoView({ behavior: 'smooth' });
+        });
+    });
+    
+    // Mobile menu toggle
+    const mobileBtn = document.getElementById("mobileMenuBtn");
+    const navLinks = document.getElementById("navLinks");
+    mobileBtn?.addEventListener("click", () => {
+        navLinks.classList.toggle("mobile-nav-active");
+    });
+    
+    // AOS-like scroll animations
+    const aosElements = document.querySelectorAll("[data-aos]");
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(e => { if(e.isIntersecting) e.target.classList.add("aos-animate"); });
+    }, { threshold: 0.1 });
+    aosElements.forEach(el => observer.observe(el));
+    
+    // Contact form handler
+    document.getElementById("contactForm")?.addEventListener("submit", (e) => { 
+        e.preventDefault(); 
+        alert("Thank you! A mentor will reach out within 24h."); 
+    });
+</script>
+</body>
+</html>
